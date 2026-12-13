@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use NGFDS in your work, please cite this software."
+title: "NGFDS: Data Sonification App"
+type: software
+version: "0.1"
+authors:
+  - given-names: Nikolas
+    family-names: Gomes
+  - given-names: Joana
+    family-names: Burd
+    orcid: "https://orcid.org/0000-0001-5285-5957"
+repository-code: "https://github.com/nack-wav/ngfds"
+url: "https://www.joanaburd.com/data-sonification-app"
+abstract: "Graphical SuperCollider application that maps tabular data to sound parameters for artistic research and experimentation."
+keywords:
+  - data sonification
+  - artistic research
+  - SuperCollider
